@@ -1,0 +1,7 @@
+{
+  "name": "Talksy",
+  "description": "A vibrant mini social media application with AI-powered features, user profiles, posts, comments, and real-time simulations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
